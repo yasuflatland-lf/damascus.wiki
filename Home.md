@@ -20,6 +20,6 @@ Also Damascus assist to generate the custom template files specifically for your
 * Activities (The activities on the portlet will be recorded and visible on an activity portlet)
 * Multiple service builder portlets at once
 
-Damascus just generates the scaffolding codes, so you need to customize them according to your requirements. Please see [codes where you need to implement](https://github.com/yasuflatland-lf/damascus/wiki/3.-Where-requires-custom-implimentations) for more details.
+Damascus just generates the scaffolding codes, so you need to customize them according to your requirements. Please see [codes where you need to implement](https://github.com/yasuflatland-lf/damascus/wiki/3.-Where-requires-custom-implementations) for more details.
 
 Also, Damascus support custom template generation for your projects.
